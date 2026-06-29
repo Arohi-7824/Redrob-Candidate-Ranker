@@ -1,0 +1,51 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,0.7000,"Recommendation Systems Engineer (6.0yr) with relevant skills: FAISS, Pinecone, Embeddings. Open to work; based in hyderabad, telangana."
+CAND_0000015,2,0.4264,Software Engineer (5.4yr) — partial profile match; skills adjacent but not core fit. Open to work; india-based; concerns: career history lacks production ml evidence.
+CAND_0000014,3,0.4188,"Frontend Engineer (8.4yr) — partial profile match; skills adjacent but not core fit. Based in hyderabad, telangana; concerns: career history lacks production ml evidence."
+CAND_0000023,4,0.3969,Software Engineer (3.7yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence.
+CAND_0000035,5,0.3783,"Full Stack Developer (4.3yr) — partial profile match; skills adjacent but not core fit. Based in hyderabad, telangana; concerns: career history lacks production ml evidence."
+CAND_0000021,6,0.3321,"Project Manager (14.5yr) with relevant skills: Recommendation Systems, Fine-tuning LLMs, Pinecone. India-based; concerns: career history lacks production ml evidence."
+CAND_0000001,7,0.3155,Backend Engineer (6.9yr) — partial profile match; skills adjacent but not core fit. Open to work; concerns: career history lacks production ml evidence.
+CAND_0000043,8,0.3007,Cloud Engineer (8.3yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence; long notice period (120d); low recruiter response rate (4%).
+CAND_0000032,9,0.2973,".NET Developer (8.1yr) — partial profile match; skills adjacent but not core fit. Based in gurgaon, haryana; concerns: career history lacks production ml evidence; long notice period (150d)."
+CAND_0000038,10,0.2666,Java Developer (6.7yr) — partial profile match; skills adjacent but not core fit. Open to work; india-based; concerns: career history lacks production ml evidence; low recruiter response rate (20%).
+CAND_0000010,11,0.2647,Data Engineer (4.6yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence; long notice period (120d).
+CAND_0000048,12,0.2629,"Mobile Developer (9.7yr) — partial profile match; skills adjacent but not core fit. Open to work; based in hyderabad, telangana; concerns: career history lacks production ml evidence; long notice period (120d)."
+CAND_0000026,13,0.2627,Graphic Designer (6.8yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000020,14,0.2624,Mechanical Engineer (6.3yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000002,15,0.2585,"Operations Manager (12.5yr) — partial profile match; skills adjacent but not core fit. Open to work; based in chennai, tamil nadu; concerns: career history lacks production ml evidence; low recruiter response rate (29%)."
+CAND_0000024,16,0.2584,HR Manager (7.5yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000042,17,0.2551,HR Manager (5.0yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence.
+CAND_0000030,18,0.2509,Marketing Manager (10.0yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000046,19,0.2505,Mechanical Engineer (7.8yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence.
+CAND_0000027,20,0.2494,"DevOps Engineer (3.9yr) — partial profile match; skills adjacent but not core fit. Open to work; based in kolkata, west bengal; concerns: career history lacks production ml evidence."
+CAND_0000029,21,0.2484,"Business Analyst (7.2yr) — partial profile match; skills adjacent but not core fit. Based in noida, uttar pradesh; concerns: career history lacks production ml evidence; low recruiter response rate (12%)."
+CAND_0000016,22,0.2480,"Accountant (5.3yr) — partial profile match; skills adjacent but not core fit. Open to work; based in gurgaon, haryana; concerns: career history lacks production ml evidence."
+CAND_0000041,23,0.2462,"Operations Manager (13.7yr) — partial profile match; skills adjacent but not core fit. Open to work; based in delhi, delhi; concerns: career history lacks production ml evidence; low recruiter response rate (7%)."
+CAND_0000011,24,0.2438,"QA Engineer (2.0yr) — partial profile match; skills adjacent but not core fit. Based in hyderabad, telangana; concerns: career history lacks production ml evidence."
+CAND_0000005,25,0.2425,"Accountant (11.0yr) — partial profile match; skills adjacent but not core fit. Open to work; based in gurgaon, haryana; concerns: career history lacks production ml evidence."
+CAND_0000007,26,0.2378,"Civil Engineer (5.5yr) — partial profile match; skills adjacent but not core fit. Based in gurgaon, haryana; concerns: career history lacks production ml evidence."
+CAND_0000033,27,0.2372,"Graphic Designer (8.6yr) — partial profile match; skills adjacent but not core fit. Open to work; based in pune, maharashtra; concerns: career history lacks production ml evidence; low recruiter response rate (8%)."
+CAND_0000044,28,0.2341,Frontend Engineer (5.7yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000017,29,0.2336,"Accountant (12.3yr) — partial profile match; skills adjacent but not core fit. Based in bangalore, karnataka; concerns: career history lacks production ml evidence; low recruiter response rate (27%)."
+CAND_0000025,30,0.2287,Frontend Engineer (7.3yr) — partial profile match; skills adjacent but not core fit. Open to work; india-based; concerns: career history lacks production ml evidence; long notice period (120d).
+CAND_0000008,31,0.2270,"Operations Manager (3.6yr) — partial profile match; skills adjacent but not core fit. Based in noida, uttar pradesh; concerns: career history lacks production ml evidence."
+CAND_0000006,32,0.2232,Business Analyst (6.0yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence; long notice period (150d); low recruiter response rate (12%).
+CAND_0000045,33,0.2208,Project Manager (12.2yr) — partial profile match; skills adjacent but not core fit. Open to work; india-based; concerns: career history lacks production ml evidence.
+CAND_0000050,34,0.2160,"Business Analyst (13.5yr) — partial profile match; skills adjacent but not core fit. Based in gurgaon, haryana; concerns: career history lacks production ml evidence."
+CAND_0000037,35,0.2134,Business Analyst (14.3yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence.
+CAND_0000039,36,0.2102,Marketing Manager (3.9yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000049,37,0.2073,Mechanical Engineer (11.8yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence; long notice period (120d).
+CAND_0000019,38,0.2071,Project Manager (6.5yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000022,39,0.2042,Mechanical Engineer (1.1yr) — partial profile match; skills adjacent but not core fit. Open to work; concerns: career history lacks production ml evidence; long notice period (150d); low recruiter response rate (27%).
+CAND_0000036,40,0.2042,Project Manager (11.3yr) — partial profile match; skills adjacent but not core fit. Open to work; india-based; concerns: career history lacks production ml evidence.
+CAND_0000018,41,0.2035,Frontend Engineer (6.6yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence; long notice period (120d); low recruiter response rate (16%).
+CAND_0000034,42,0.1973,Business Analyst (14.5yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence; low recruiter response rate (15%).
+CAND_0000009,43,0.1967,Mechanical Engineer (11.0yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence; long notice period (150d).
+CAND_0000013,44,0.1834,Civil Engineer (1.1yr) — partial profile match; skills adjacent but not core fit. Open to work; concerns: career history lacks production ml evidence; low recruiter response rate (28%).
+CAND_0000004,45,0.1800,Marketing Manager (3.8yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence; long notice period (120d); low recruiter response rate (26%).
+CAND_0000012,46,0.1645,Operations Manager (1.1yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence; low recruiter response rate (16%).
+CAND_0000028,47,0.1609,Operations Manager (1.1yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence; low recruiter response rate (14%).
+CAND_0000040,48,0.1600,Customer Support (1.6yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000047,49,0.1596,Project Manager (2.4yr) — partial profile match; skills adjacent but not core fit. India-based; concerns: career history lacks production ml evidence.
+CAND_0000003,50,0.1524,Customer Support (1.1yr) — partial profile match; skills adjacent but not core fit. Concerns: career history lacks production ml evidence; long notice period (150d).

@@ -10,7 +10,7 @@ primary_contact:
 
 # Code and reproducibility
 
-github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+github_repo: https://github.com/Arohi-7824/Redrob-Candidate-Ranker
 
 
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
